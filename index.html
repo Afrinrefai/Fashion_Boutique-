@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> -->
+    <title>Fashion Boutique</title>
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0px 10px;
+            border-bottom: 1px solid rgb(246, 88, 246);
+            background-color: white;
+        }
+
+        h1,
+        h2 {
+            font-weight: 700;
+            color: rgb(127, 3, 71);
+            text-align: center;
+        }
+
+        h2 {
+            margin: 30px 10px;
+        }
+
+        ul {
+            display: flex;
+            gap: 10px;
+            list-style-type: none;
+        }
+
+        .bg {
+            width: 100vw;
+            height: 85vh;
+            z-index: -1;
+        }
+
+        .banner {
+            position: relative;
+        }
+
+
+        .banner_content {
+            z-index: 2;
+            position: absolute;
+            display: flex;
+            top: 30%;
+            left: 32%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 10px;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        .about {
+            position: relative;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .about img {
+            width: 200px;
+            border-radius: 100%;
+        }
+
+        .about_content {
+            display: flex;
+            gap: 20px;
+            text-align: justify;
+        }
+
+        .about_content p {
+            padding: 20px;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 10px;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .card {
+            text-align: justify;
+            width: 150px;
+            padding: 10px;
+            border: 1px solid rgb(246, 88, 246);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card img {
+            width: 150px;
+        }
+
+        button {
+            width: 80%;
+            background-color: pink;
+            border: none;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        button:hover {
+            background-color: white;
+            border: 1px solid rgb(127, 3, 71);
+            color: rgb(127, 3, 71);
+        }
+
+        footer {
+            text-align: center;
+            background-color: rgb(127, 3, 71);
+            color: white;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .links {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Fashion Boutique</h1>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Collections</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="banner">
+            <img class="bg" src="asset/banner_bg.png" alt="">
+            <div class="banner_content">
+                <h1>One Stop Fashion Hub</h1>
+                <p>Explore varities of fashion clothing and accessories and purchase it in one place.</p>
+            </div>
+        </div>
+
+        <div class="about">
+            <h2>About Us</h2>
+            <div class="about_content">
+                <img src="asset/fashion1.png" alt="">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta id, quaerat quasi rerum ipsam libero
+                    expedita possimus, eum saepe minima, deserunt sed. Fugit quod natus modi asperiores. Animi, quis.
+                    Nemo, ipsa quam ad magnam cum odio aut sint consectetur, veritatis reiciendis atque ipsam? Quidem
+                    magni asperiores illum minima, aperiam voluptatem reprehenderit, incidunt laborum pariatur quis
+                    dolores suscipit praesentium eum mollitia perspiciatis deleniti laboriosam omnis officiis! Inventore
+                    iure dolorum iste asperiores voluptatibus nemo, fuga cumque minima, assumenda voluptatem velit
+                    quibusdam facere praesentium vitae omnis magni ullam alias dolor mollitia error hic aut perspiciatis
+                    atque eligendi! Eum autem quaerat explicabo reprehenderit soluta ratione pariatur blanditiis
+                    laudantium repellat cumque? Officiis a id eveniet, laboriosam veritatis dignissimos aliquid magni
+                    cum modi! Sit facere asperiores magni sed corporis dolorem voluptatibus perspiciatis modi libero
+                    totam quidem consectetur fugit rem consequatur ipsa hic laboriosam quae voluptas nemo a molestiae,
+                    vel ad alias amet. Nemo distinctio harum reiciendis alias, deserunt consectetur sit quo rem tempore
+                    modi illo quasi aliquid, facilis eveniet incidunt porro. Velit necessitatibus fuga adipisci soluta
+                    omnis deleniti explicabo voluptatem autem laboriosam possimus, recusandae rerum suscipit impedit
+                    nemo natus nesciunt sapiente dicta sunt, incidunt nihil quod quia corrupti esse porro. Non quidem
+                    inventore corporis beatae provident.
+                </p>
+            </div>
+        </div>
+
+        <div class="collections">
+            <h2>Trending Collections</h2>
+            <div class="gallery">
+                <div class="col"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+                <div class="col-3"> <img src="asset/fashion1.png" alt="Thumbnail_1"></div>
+            </div>
+        </div>
+
+        <h2>Top Selling - Grab yours fast</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="asset/fashion1.png" alt="">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio repellendus veniam sapiente sed natus
+                    error distinctio placeat temporibus, sunt dolor!</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="asset/fashion1.png" alt="">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio repellendus veniam sapiente sed natus
+                    error distinctio placeat temporibus, sunt dolor!</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="asset/fashion1.png" alt="">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio repellendus veniam sapiente sed natus
+                    error distinctio placeat temporibus, sunt dolor!</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="asset/fashion1.png" alt="">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio repellendus veniam sapiente sed natus
+                    error distinctio placeat temporibus, sunt dolor!</p>
+                <button>Buy Now</button>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>&copy; All rights reserved</p>
+            <div class="links">
+                <a href="#">Follow us on : </a>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Myntra</a>
+            </div>
+
+
+        </footer>
+    </main>
+</body>
+<!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> -->
+
+</html>
